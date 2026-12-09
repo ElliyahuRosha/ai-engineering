@@ -6,7 +6,7 @@
 
 The replay shows one winning game on seed 49. The snake collects all 15 food items and fills the board.
 
-This project implements a Gymnasium Snake environment and trains a Deep Q-Network in PyTorch using experience replay and a target network.
+This project implements a self made Gymnasium Snake environment and trains a Deep Q-Network in PyTorch using experience replay and a target network.
 
 - `snake_env.py` defines the environment, rewards, and rendering.
 - `main.py` trains and evaluates the DQN and writes checkpoints to `runs/`.
